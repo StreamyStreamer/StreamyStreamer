@@ -4,7 +4,7 @@
 <img width="20" height="20" alt="3e20f2a4" src="https://github.com/user-attachments/assets/e015e0cf-d0d6-4742-aaaa-5aa61329e628" /> 𝘏𝘪𝘪!!! 𝘐 𝘢𝘮 𝙎𝙏𝙍𝙀𝘼𝙈𝙔 𝘣𝘶𝘵 𝘺𝘰𝘶 𝘤𝘢𝘯 𝘢𝘭𝘴𝘰 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘴𝘵𝘦𝘢𝘮𝘦𝘳 (𝘓𝘖𝘓)
 
 
-<img width="20" height="20" alt="c3e4478c" src="https://github.com/user-attachments/assets/394c8ca9-606f-4059-84fe-001ebcabe56b" /> If you wanna know more abt me check out my [strawpage](https://streamysteamer.straw.page/) or [guns.lol!!](https://guns.lol/streamysteamer)
+<img width="20" height="20" alt="c3e4478c" src="https://github.com/user-attachments/assets/394c8ca9-606f-4059-84fe-001ebcabe56b" />If you wanna know more abt me check out my [strawpage](https://streamysteamer.straw.page/) or [guns.lol!!](https://guns.lol/streamysteamer)
 
 <img width="150" height="20" alt="e60" src="https://github.com/user-attachments/assets/535e8eac-a479-421c-a65a-bd5c044e98cb" />
 <img width="150" height="20" alt="e4" src="https://github.com/user-attachments/assets/1066a8b3-e014-4196-8a80-52e8a451c810" />
