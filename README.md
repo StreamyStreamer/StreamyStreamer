@@ -1,4 +1,3 @@
-
 <img width="1920" height="1080" alt="ezgif com-gif-maker" src="https://github.com/user-attachments/assets/7e212149-56ab-4b5d-9f66-dc8dbdc8ce7c" />
 
 <img width="20" height="20" alt="3e20f2a4" src="https://github.com/user-attachments/assets/e015e0cf-d0d6-4742-aaaa-5aa61329e628" /> 𝘏𝘪𝘪!!! 𝘐 𝘢𝘮 𝙎𝙏𝙍𝙀𝘼𝙈𝙔 𝘣𝘶𝘵 𝘺𝘰𝘶 𝘤𝘢𝘯 𝘢𝘭𝘴𝘰 𝘤𝘢𝘭𝘭 𝘮𝘦 𝘴𝘵𝘦𝘢𝘮𝘦𝘳 (𝘓𝘖𝘓)
